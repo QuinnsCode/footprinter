@@ -25,36 +25,36 @@ export const rj45_def = base_def.extend({
     .boolean()
     .default(false)
     .describe("mirror the eight signal pins so pin 1 is in the top row"),
-  p: length.default("1.02mm").describe("horizontal signal-pin pitch"),
-  py: length.default("1.78mm").describe("signal-row pitch"),
-  id: length.default("0.9144mm").describe("signal and LED hole diameter"),
-  od: length.default("1.524mm").describe("signal and LED outer diameter"),
+  p: length.prefault("1.02mm").describe("horizontal signal-pin pitch"),
+  py: length.prefault("1.78mm").describe("signal-row pitch"),
+  id: length.prefault("0.9144mm").describe("signal and LED hole diameter"),
+  od: length.prefault("1.524mm").describe("signal and LED outer diameter"),
   shieldx: length
-    .default("8.13mm")
+    .prefault("8.13mm")
     .describe("shield-pin x offset from the footprint center"),
   shieldy: length
-    .default("0.13mm")
+    .prefault("0.13mm")
     .describe("signed shield-pin y offset from the signal-row center"),
-  shieldid: length.default("1.8mm").describe("shield-pin hole diameter"),
-  shieldod: length.default("2.5mm").describe("shield-pin outer diameter"),
+  shieldid: length.prefault("1.8mm").describe("shield-pin hole diameter"),
+  shieldod: length.prefault("2.5mm").describe("shield-pin outer diameter"),
   holex: length
-    .default("6.35mm")
+    .prefault("6.35mm")
     .describe("locator-hole x offset from the footprint center"),
   holey: length
-    .default("-3.43mm")
+    .prefault("-3.43mm")
     .describe("signed locator-hole y offset from the signal-row center"),
-  holed: length.default("3.25mm").describe("locator-hole diameter"),
+  holed: length.prefault("3.25mm").describe("locator-hole diameter"),
   ledx: length
-    .default("4.57mm")
+    .prefault("4.57mm")
     .describe("inner LED-pin x offset from the footprint center"),
-  ledp: length.default("2.29mm").describe("pitch within each LED-pin pair"),
+  ledp: length.prefault("2.29mm").describe("pitch within each LED-pin pair"),
   ledy: length
-    .default("5.7mm")
+    .prefault("5.7mm")
     .describe("signed LED-pin y offset from the signal-row center"),
-  w: length.default("16.26mm").describe("connector body width"),
-  h: length.default("15.88mm").describe("connector body height"),
+  w: length.prefault("16.26mm").describe("connector body width"),
+  h: length.prefault("15.88mm").describe("connector body height"),
   bodyy: length
-    .default("-0.96mm")
+    .prefault("-0.96mm")
     .describe("signed connector body center y offset"),
 })
 

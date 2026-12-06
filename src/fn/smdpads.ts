@@ -13,9 +13,9 @@ export const smdpads_def = base_def
   .extend({
     fn: z.literal("smdpads"),
     num_pins: z.number().int().positive().default(3),
-    p: length.default("1mm").describe("pad center pitch"),
-    pw: length.default("1mm").describe("outer pad width"),
-    ph: length.default("1mm").describe("pad height"),
+    p: length.prefault("1mm").describe("pad center pitch"),
+    pw: length.prefault("1mm").describe("outer pad width"),
+    ph: length.prefault("1mm").describe("pad height"),
     cyw: length.optional().describe("courtyard width"),
     cyh: length.optional().describe("courtyard height"),
     centerpadwidth: length.optional().describe("center pad width"),

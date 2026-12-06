@@ -26,36 +26,36 @@ export const usba_def = base_def
     pinstart: z.coerce.number().int().positive().default(1),
     reverse: z.boolean().default(false),
     p: positiveLength
-      .default("2.5mm")
+      .prefault("2.5mm")
       .describe("pitch within each outer contact pair"),
     centerp: positiveLength
-      .default("2mm")
+      .prefault("2mm")
       .describe("pitch between the two inner contacts"),
     id: positiveLength
-      .default("0.92mm")
+      .prefault("0.92mm")
       .describe("electrical contact drill diameter"),
     ring: positiveLength
-      .default("0.3mm")
+      .prefault("0.3mm")
       .describe("electrical contact annular ring"),
     shieldspan: positiveLength
-      .default("13.14mm")
+      .prefault("13.14mm")
       .describe("shell mounting-hole center span"),
     shieldy: length
       .refine(Number.isFinite, "dimension must be finite")
-      .default("-2.71mm")
+      .prefault("-2.71mm")
       .describe("signed shell row offset from the contact row"),
     shieldid: positiveLength
-      .default("2.3mm")
+      .prefault("2.3mm")
       .describe("shell mounting-hole drill diameter"),
     shieldring: positiveLength
-      .default("0.3mm")
+      .prefault("0.3mm")
       .describe("shell mounting-hole annular ring"),
-    w: positiveLength.default("13.1mm").describe("body width"),
+    w: positiveLength.prefault("13.1mm").describe("body width"),
     h: positiveLength
-      .default("13.85mm")
+      .prefault("13.85mm")
       .describe("body length toward mating edge"),
     bodybottom: positiveLength
-      .default("12.99mm")
+      .prefault("12.99mm")
       .describe("mating-edge distance from contact row"),
   })
   .superRefine((params, ctx) => {
