@@ -17,27 +17,27 @@ export const smdslideswitch_def = base_def.extend({
   num_pins: z.literal(7).default(7),
   signalcols: z.coerce.number().int().min(3).default(3),
   missing: function_call.default([]),
-  p: length.default("1mm").describe("signal-pad column pitch"),
-  pw: length.default("0.7mm").describe("signal-pad width"),
-  pl: length.default("1.5mm").describe("signal-pad length"),
+  p: length.prefault("1mm").describe("signal-pad column pitch"),
+  pw: length.prefault("0.7mm").describe("signal-pad width"),
+  pl: length.prefault("1.5mm").describe("signal-pad length"),
   mounty: length
-    .default("-1.8mm")
+    .prefault("-1.8mm")
     .describe("Y position of the mounting-pad row center"),
   mpx: length
-    .default("5.5mm")
+    .prefault("5.5mm")
     .describe("horizontal center-to-center mounting-pad distance"),
   mpy: length
-    .default("2.2mm")
+    .prefault("2.2mm")
     .describe("vertical center-to-center mounting-pad distance"),
-  mpw: length.default("1mm").describe("mounting-pad width"),
-  mpl: length.default("0.8mm").describe("mounting-pad length"),
+  mpw: length.prefault("1mm").describe("mounting-pad width"),
+  mpl: length.prefault("0.8mm").describe("mounting-pad length"),
   holex: length
-    .default("1.5mm")
+    .prefault("1.5mm")
     .describe("alignment-hole X distance from the footprint center"),
   holey: length
     .optional()
     .describe("alignment-hole Y position; defaults to mounty"),
-  holed: length.default("0.9mm").describe("alignment-hole diameter"),
+  holed: length.prefault("0.9mm").describe("alignment-hole diameter"),
   noholes: z.boolean().optional().default(false),
 })
 

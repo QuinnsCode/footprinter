@@ -27,11 +27,11 @@ const generate_u_curve = (
 
 export const hc49_def = base_def.extend({
   fn: z.string(),
-  p: length.optional().default("4.88mm"),
-  id: length.optional().default("0.8mm"),
-  od: length.optional().default("1.5mm"),
-  w: length.optional().default("5.6mm"),
-  h: length.optional().default("3.5mm"),
+  p: length.prefault("4.88mm"),
+  id: length.prefault("0.8mm"),
+  od: length.prefault("1.5mm"),
+  w: length.prefault("5.6mm"),
+  h: length.prefault("3.5mm"),
 })
 
 export type Hc49Def = z.input<typeof hc49_def>

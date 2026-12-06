@@ -27,57 +27,61 @@ export const usbmicro_def = base_def
     noflange: z.literal(false).default(false),
     pinstart: z.coerce.number().int().positive().default(1),
     reverse: z.boolean().default(false),
-    p: positiveLength.default("0.65mm").describe("electrical contact pitch"),
+    p: positiveLength.prefault("0.65mm").describe("electrical contact pitch"),
     pw: positiveLength
-      .default("0.4mm")
+      .prefault("0.4mm")
       .describe("electrical contact pad width"),
     ph: positiveLength
-      .default("1.35mm")
+      .prefault("1.35mm")
       .describe("electrical contact pad height"),
     rowy: finiteLength
-      .default("2.675mm")
+      .prefault("2.675mm")
       .describe("contact row from front slots"),
     rearspan: positiveLength
-      .default("5mm")
+      .prefault("5mm")
       .describe("rear shell slot center span"),
     reary: finiteLength
-      .default("2.7mm")
+      .prefault("2.7mm")
       .describe("rear shell row from front slots"),
-    rearhw: positiveLength.default("0.85mm").describe("rear shell slot width"),
-    rearhh: positiveLength.default("0.55mm").describe("rear shell slot height"),
+    rearhw: positiveLength.prefault("0.85mm").describe("rear shell slot width"),
+    rearhh: positiveLength
+      .prefault("0.55mm")
+      .describe("rear shell slot height"),
     rearring: positiveLength
-      .default("0.2mm")
+      .prefault("0.2mm")
       .describe("rear shell annular ring"),
     frontspan: positiveLength
-      .default("7mm")
+      .prefault("7mm")
       .describe("front shell slot center span"),
-    fronthw: positiveLength.default("0.5mm").describe("front shell slot width"),
+    fronthw: positiveLength
+      .prefault("0.5mm")
+      .describe("front shell slot width"),
     fronthh: positiveLength
-      .default("1.15mm")
+      .prefault("1.15mm")
       .describe("front shell slot height"),
     frontpw: positiveLength
-      .default("1mm")
+      .prefault("1mm")
       .describe("centered front shell land width"),
     frontph: positiveLength
-      .default("1.55mm")
+      .prefault("1.55mm")
       .describe("centered front shell land height"),
     tabspan: positiveLength
-      .default("2mm")
+      .prefault("2mm")
       .describe("inner shell SMT tab center span"),
     tabpw: positiveLength
-      .default("1.5mm")
+      .prefault("1.5mm")
       .describe("inner shell SMT tab pad width"),
     tabph: positiveLength
-      .default("1.55mm")
+      .prefault("1.55mm")
       .describe("inner shell SMT tab pad height"),
     w: positiveLength
-      .default("8mm")
+      .prefault("8mm")
       .describe("body width including front flange"),
     bodytop: positiveLength
-      .default("2.7mm")
+      .prefault("2.7mm")
       .describe("body extent behind front slots"),
     bodybottom: positiveLength
-      .default("2.3mm")
+      .prefault("2.3mm")
       .describe("body extent toward mating edge"),
   })
   .superRefine((params, ctx) => {

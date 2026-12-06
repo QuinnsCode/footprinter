@@ -27,8 +27,8 @@ const side_pin_count = z.coerce.number().int().positive().optional()
 
 export const base_quad_def = base_def.extend({
   fn: z.string(),
-  cc: z.boolean().default(true).optional(),
-  ccw: z.boolean().default(true).optional(),
+  cc: z.boolean().optional(),
+  ccw: z.boolean().optional(),
   startingpin: z
     .string()
     .or(z.array(pin_order_specifier))
@@ -46,7 +46,7 @@ export const base_quad_def = base_def.extend({
   topbottompins: side_pin_count,
   w: length.optional(),
   h: length.optional(),
-  p: length.default(length.parse("0.5mm")),
+  p: length.prefault(length.parse("0.5mm")),
   px: length.optional().describe("top and bottom side pad pitch"),
   py: length.optional().describe("left and right side pad pitch"),
   pw: length.optional(),

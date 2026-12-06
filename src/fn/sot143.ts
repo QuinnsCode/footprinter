@@ -9,14 +9,14 @@ import { base_def } from "../helpers/zod/base_def"
 export const sot143_def = base_def.extend({
   fn: z.literal("sot143"),
   num_pins: z.literal(4).default(4),
-  p: length.default("2.382774mm"),
-  px: length.default("1.89992mm"),
-  pw: length.default("0.8382mm"),
-  ph: length.default("0.8382mm"),
-  pin1padwidth: length.default("1.1938mm"),
-  pin1centeroffsetx: length.default("0.199898mm"),
-  w: length.default("3mm"),
-  h: length.default("2.9mm"),
+  p: length.prefault("2.382774mm"),
+  px: length.prefault("1.89992mm"),
+  pw: length.prefault("0.8382mm"),
+  ph: length.prefault("0.8382mm"),
+  pin1padwidth: length.prefault("1.1938mm"),
+  pin1centeroffsetx: length.prefault("0.199898mm"),
+  w: length.prefault("3mm"),
+  h: length.prefault("2.9mm"),
 })
 
 export const sot143 = (

@@ -46,8 +46,14 @@ export const createStandardFlatLeadDiodeDef = <const TName extends string>(
   defaults: StandardFlatLeadDiodeDefaults,
 ) =>
   base_def
+    .extend(
+      // A computed key typed by a generic widens to an index signature, which
+      // zod 4's extend would merge into every other field's type.
+      { [name]: z.literal(true).optional() } as {
+        [K in TName]: z.ZodOptional<z.ZodLiteral<true>>
+      },
+    )
     .extend({
-      [name]: z.literal(true).optional(),
       fn: z.literal(name),
       string: z.string().optional(),
       origin: z.string().optional(),

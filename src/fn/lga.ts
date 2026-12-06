@@ -70,8 +70,8 @@ export const lga_def = base_def.extend({
     .optional(),
   w: length.optional(),
   h: length.optional(),
-  pw: length.default(length.parse("0.28mm")),
-  pl: length.default(length.parse("0.7mm")),
+  pw: length.prefault(length.parse("0.28mm")),
+  pl: length.prefault(length.parse("0.7mm")),
   pillpads: z.boolean().optional().default(false),
 })
 
