@@ -44,14 +44,18 @@ export const usbmicro_def = base_def
       .prefault("2.7mm")
       .describe("rear shell row from front slots"),
     rearhw: positiveLength.prefault("0.85mm").describe("rear shell slot width"),
-    rearhh: positiveLength.prefault("0.55mm").describe("rear shell slot height"),
+    rearhh: positiveLength
+      .prefault("0.55mm")
+      .describe("rear shell slot height"),
     rearring: positiveLength
       .prefault("0.2mm")
       .describe("rear shell annular ring"),
     frontspan: positiveLength
       .prefault("7mm")
       .describe("front shell slot center span"),
-    fronthw: positiveLength.prefault("0.5mm").describe("front shell slot width"),
+    fronthw: positiveLength
+      .prefault("0.5mm")
+      .describe("front shell slot width"),
     fronthh: positiveLength
       .prefault("1.15mm")
       .describe("front shell slot height"),

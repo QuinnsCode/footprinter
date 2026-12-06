@@ -12,7 +12,9 @@ import { base_def } from "../helpers/zod/base_def"
 export const dpak_def = base_def.extend({
   fn: z.string(),
   num_pins: z.union([z.literal(3), z.literal(5), z.literal(6)]).default(3),
-  p: length.prefault("2.29mm").describe("pitch between adjacent lead positions"),
+  p: length
+    .prefault("2.29mm")
+    .describe("pitch between adjacent lead positions"),
   pw: length.prefault("1.6mm").describe("lead pad width along the pin column"),
   pl: length.prefault("3mm").describe("lead pad length toward the package"),
   tabw: length.prefault("6.2mm").describe("large tab pad width"),
