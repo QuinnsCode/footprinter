@@ -27,8 +27,8 @@ const side_pin_count = z.coerce.number().int().positive().optional()
 
 export const base_quad_def = base_def.extend({
   fn: z.string(),
-  cc: z.boolean().default(true).optional(),
-  ccw: z.boolean().default(true).optional(),
+  cc: z.boolean().optional(),
+  ccw: z.boolean().optional(),
   startingpin: z
     .string()
     .or(z.array(pin_order_specifier))
